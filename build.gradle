@@ -1,0 +1,75 @@
+plugins {
+    id 'fabric-loom' version '1.7.4'
+}
+
+version = '1.0.0'
+group = 'dev.stellarremote'
+
+base {
+    archivesName = 'StellarRemote'
+}
+
+repositories {
+    mavenCentral()
+}
+
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        stellar_remote {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.20.1'
+    mappings 'net.fabricmc:yarn:1.20.1+build.10:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.16.14'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.92.6+1.20.1'
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand version: project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+    withSourcesJar()
+}
+
+sourceSets {
+    gameTest {
+        compileClasspath += main.output + main.compileClasspath
+        runtimeClasspath += main.output + main.runtimeClasspath
+    }
+}
+
+loom {
+    mods {
+        stellar_remote_test {
+            sourceSet sourceSets.gameTest
+        }
+    }
+
+    runs {
+        gameTest {
+            server()
+            name 'Stellar Remote GameTest'
+            source sourceSets.gameTest
+            runDir 'build/game-test'
+            vmArg '-Dfabric-api.gametest'
+            vmArg "-Dfabric-api.gametest.report-file=${layout.buildDirectory.file('game-test/results.xml').get().asFile}"
+        }
+    }
+}

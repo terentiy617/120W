@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_echo_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["minecraft:echo_shard"]}]}
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {"recipe": "stellar_remote:remote"}
+    }
+  },
+  "requirements": [["has_echo_shard", "has_recipe"]],
+  "rewards": {"recipes": ["stellar_remote:remote"]}
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "stellar_remote_test",
+  "version": "1.0.0",
+  "name": "Stellar Remote GameTest",
+  "environment": "server",
+  "depends": {"stellar_remote": "*"},
+  "entrypoints": {"fabric-gametest": ["dev.stellarremote.test.StellarGameTests"]}
+}

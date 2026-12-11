@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "stellar_remote:umbral_stone",
+    "stellar_remote:pale_stone",
+    "stellar_remote:violet_stone",
+    "stellar_remote:fracture",
+    "stellar_remote:spire"
+  ]
+}

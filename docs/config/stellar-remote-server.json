@@ -1,0 +1,13 @@
+{
+  "cooldownSeconds": 30,
+  "targetRange": 96,
+  "observerRange": 192,
+  "cinematicTicks": 120,
+  "effectScale": 1.0,
+  "modifyTerrain": false,
+  "restoreTerrain": true,
+  "restorationDelaySeconds": 90,
+  "craterRadius": 16,
+  "craterDepth": 8,
+  "terrainEditsPerTick": 128
+}

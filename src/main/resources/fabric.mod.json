@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "stellar_remote",
+  "version": "${version}",
+  "name": "Stellar Remote",
+  "description": "A stellar artifact with real-time cinematics and optional reversible terrain effects.",
+  "environment": "*",
+  "icon": "assets/stellar_remote/icon.png",
+  "entrypoints": {
+    "main": ["dev.stellarremote.StellarRemote"],
+    "client": ["dev.stellarremote.client.StellarClient"]
+  },
+  "mixins": [{"config": "stellar_remote.client.mixins.json", "environment": "client"}],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": ">=0.92.2",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}

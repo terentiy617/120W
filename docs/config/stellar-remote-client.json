@@ -1,0 +1,12 @@
+{
+  "quality": "HIGH",
+  "glow": 1.0,
+  "particleDensity": 1.0,
+  "renderDistance": 192,
+  "effectSize": 1.0,
+  "volume": 0.75,
+  "cameraShake": true,
+  "brightFlashes": true,
+  "cinematic": true,
+  "postProcessing": true
+}

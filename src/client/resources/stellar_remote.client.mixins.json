@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.stellarremote.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "CameraMixin",
+    "GameRendererMixin",
+    "ItemRendererAccess"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

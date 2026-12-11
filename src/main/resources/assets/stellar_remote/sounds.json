@@ -1,0 +1,65 @@
+{
+  "activate": {
+    "subtitle": "subtitles.stellar_remote.activate",
+    "sounds": [
+      {
+        "name": "stellar_remote:activate",
+        "attenuation_distance": 192
+      }
+    ]
+  },
+  "charge": {
+    "subtitle": "subtitles.stellar_remote.charge",
+    "sounds": [
+      {
+        "name": "stellar_remote:charge",
+        "attenuation_distance": 192
+      }
+    ]
+  },
+  "space": {
+    "subtitle": "subtitles.stellar_remote.space",
+    "sounds": [
+      {
+        "name": "stellar_remote:space",
+        "attenuation_distance": 192
+      }
+    ]
+  },
+  "transit": {
+    "subtitle": "subtitles.stellar_remote.transit",
+    "sounds": [
+      {
+        "name": "stellar_remote:transit",
+        "attenuation_distance": 192
+      }
+    ]
+  },
+  "star": {
+    "subtitle": "subtitles.stellar_remote.star",
+    "sounds": [
+      {
+        "name": "stellar_remote:star",
+        "attenuation_distance": 192
+      }
+    ]
+  },
+  "beam": {
+    "subtitle": "subtitles.stellar_remote.beam",
+    "sounds": [
+      {
+        "name": "stellar_remote:beam",
+        "attenuation_distance": 192
+      }
+    ]
+  },
+  "residual": {
+    "subtitle": "subtitles.stellar_remote.residual",
+    "sounds": [
+      {
+        "name": "stellar_remote:residual",
+        "attenuation_distance": 192
+      }
+    ]
+  }
+}
