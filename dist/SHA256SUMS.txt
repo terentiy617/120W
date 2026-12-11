@@ -1,0 +1,2 @@
+4066c92f30d1a0c1e220fdecee2fb00c50e82a5f35fd2bb9093d260bcb5a5628  StellarRemote.jar
+290932ae4c1b8d67b3cb808afa99122d311ff24adb2c2d29cae4b965f4cd7030  StellarRemote-source.zip
